@@ -1,0 +1,28 @@
+# Environment variables
+.env
+.env.local
+
+# Node.js dependencies (if you later add a build system)
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build folders
+dist/
+build/
+
+# Coverage reports
+coverage/
