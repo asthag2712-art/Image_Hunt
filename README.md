@@ -1,4 +1,4 @@
-# Image Search Engine
+# Image Hunt
 
 ## Overview
 Image Hunt is a simple frontend web application that allows users to search for images using the Unsplash API. Users can enter a keyword, view image results in a responsive grid layout, and load additional images using the **Show More** button.
